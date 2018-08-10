@@ -1,1 +1,1 @@
-Welcome to the playtown wiki!
+From May-August 2018, I worked on bringing "Playtown!" to life. After three months of creating graphics and writing code, the final result is housed in [this](https://github.com/christine-hu/playtown) repository. Along the way, I received invaluable mentorship from Jess, Alan, Gregor, and Dana, learning tons about inclusive design and the collaboration process.
